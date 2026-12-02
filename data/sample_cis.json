@@ -1,0 +1,301 @@
+[
+  {
+    "name": "Claims Intake",
+    "sys_class_name": "cmdb_ci_business_app",
+    "owned_by": "Alex Rivera",
+    "it_application_owner": "Jordan Lee",
+    "install_status": "1",
+    "sys_id": "00000000000000000000000000000001"
+  },
+  {
+    "name": "Member Portal",
+    "sys_class_name": "cmdb_ci_business_app",
+    "owned_by": "Jordan Lee",
+    "it_application_owner": "Sam Patel",
+    "install_status": "1",
+    "sys_id": "00000000000000000000000000000002"
+  },
+  {
+    "name": "Payroll Gateway",
+    "sys_class_name": "cmdb_ci_business_app",
+    "owned_by": "Sam Patel",
+    "it_application_owner": "Taylor Kim",
+    "install_status": "1",
+    "sys_id": "00000000000000000000000000000003"
+  },
+  {
+    "name": "Field Dispatch",
+    "sys_class_name": "cmdb_ci_business_app",
+    "owned_by": "Taylor Kim",
+    "it_application_owner": "Alex Rivera",
+    "install_status": "1",
+    "sys_id": "00000000000000000000000000000004"
+  },
+  {
+    "name": "Claims Intake - PROD",
+    "sys_class_name": "cmdb_ci_service_auto",
+    "support_group": "App Support - Claims",
+    "owned_by": "Alex Rivera",
+    "operational_status": "1",
+    "install_status": "1",
+    "sys_id": "00000000000000000000000000000005"
+  },
+  {
+    "name": "Member Portal - PROD",
+    "sys_class_name": "cmdb_ci_service_auto",
+    "support_group": "App Support - Portal",
+    "owned_by": "Jordan Lee",
+    "operational_status": "1",
+    "install_status": "1",
+    "sys_id": "00000000000000000000000000000006"
+  },
+  {
+    "name": "Payroll Gateway - PROD",
+    "sys_class_name": "cmdb_ci_service_auto",
+    "support_group": "App Support - Claims",
+    "owned_by": "Sam Patel",
+    "operational_status": "1",
+    "install_status": "1",
+    "sys_id": "00000000000000000000000000000007"
+  },
+  {
+    "name": "Field Dispatch - PROD",
+    "sys_class_name": "cmdb_ci_service_auto",
+    "support_group": "App Support - Portal",
+    "owned_by": "Taylor Kim",
+    "operational_status": "1",
+    "install_status": "1",
+    "sys_id": "00000000000000000000000000000008"
+  },
+  {
+    "name": "win-app-000",
+    "sys_class_name": "cmdb_ci_win_server",
+    "serial_number": "SN-DEMO-1000",
+    "os": "Windows Server",
+    "support_group": "Windows Platform Team",
+    "owned_by": "Taylor Kim",
+    "last_discovered": "2026-11-29 10:15:00",
+    "install_status": "1",
+    "sys_id": "00000000000000000000000000000009"
+  },
+  {
+    "name": "lnx-app-001",
+    "sys_class_name": "cmdb_ci_linux_server",
+    "serial_number": "SN-DEMO-1001",
+    "os": "Linux",
+    "support_group": "Linux Platform Team",
+    "owned_by": "Alex Rivera",
+    "last_discovered": "2026-11-28 10:15:00",
+    "install_status": "1",
+    "sys_id": "0000000000000000000000000000000a"
+  },
+  {
+    "name": "win-app-002",
+    "sys_class_name": "cmdb_ci_win_server",
+    "serial_number": "SN-DEMO-1002",
+    "os": "Windows Server",
+    "support_group": "Windows Platform Team",
+    "owned_by": "Jordan Lee",
+    "last_discovered": "2026-11-27 10:15:00",
+    "install_status": "1",
+    "sys_id": "0000000000000000000000000000000b"
+  },
+  {
+    "name": "lnx-app-003",
+    "sys_class_name": "cmdb_ci_linux_server",
+    "serial_number": "SN-DEMO-1003",
+    "os": "Linux",
+    "support_group": "",
+    "owned_by": "Taylor Kim",
+    "last_discovered": "2026-11-25 10:15:00",
+    "install_status": "1",
+    "sys_id": "0000000000000000000000000000000c"
+  },
+  {
+    "name": "win-app-004",
+    "sys_class_name": "cmdb_ci_win_server",
+    "serial_number": "SN-DEMO-1004",
+    "os": "Windows Server",
+    "support_group": "Windows Platform Team",
+    "owned_by": "Jordan Lee",
+    "last_discovered": "2026-11-23 10:15:00",
+    "install_status": "1",
+    "sys_id": "0000000000000000000000000000000d"
+  },
+  {
+    "name": "lnx-app-005",
+    "sys_class_name": "cmdb_ci_linux_server",
+    "serial_number": "",
+    "os": "Linux",
+    "support_group": "Linux Platform Team",
+    "owned_by": "Alex Rivera",
+    "last_discovered": "2026-11-20 10:15:00",
+    "install_status": "1",
+    "sys_id": "0000000000000000000000000000000e"
+  },
+  {
+    "name": "lnx-app-006",
+    "sys_class_name": "cmdb_ci_linux_server",
+    "serial_number": "SN-DEMO-1006",
+    "os": "Linux",
+    "support_group": "Linux Platform Team",
+    "owned_by": "Alex Rivera",
+    "last_discovered": "2026-10-16 10:15:00",
+    "install_status": "1",
+    "sys_id": "0000000000000000000000000000000f"
+  },
+  {
+    "name": "win-app-007",
+    "sys_class_name": "cmdb_ci_win_server",
+    "serial_number": "SN-DEMO-1007",
+    "os": "Windows Server",
+    "support_group": "Windows Platform Team",
+    "owned_by": "Jordan Lee",
+    "last_discovered": "2026-09-01 10:15:00",
+    "install_status": "1",
+    "sys_id": "00000000000000000000000000000010"
+  },
+  {
+    "name": "lnx-app-008",
+    "sys_class_name": "cmdb_ci_linux_server",
+    "serial_number": "SN-DEMO-1008",
+    "os": "Linux",
+    "support_group": "Linux Platform Team",
+    "owned_by": "Sam Patel",
+    "last_discovered": "2026-11-28 10:15:00",
+    "install_status": "1",
+    "sys_id": "00000000000000000000000000000011"
+  },
+  {
+    "name": "win-app-009",
+    "sys_class_name": "cmdb_ci_win_server",
+    "serial_number": "SN-DEMO-1009",
+    "os": "Windows Server",
+    "support_group": "Windows Platform Team",
+    "owned_by": "Alex Rivera",
+    "last_discovered": "2026-11-26 10:15:00",
+    "install_status": "1",
+    "sys_id": "00000000000000000000000000000012"
+  },
+  {
+    "name": "win-app-010",
+    "sys_class_name": "cmdb_ci_win_server",
+    "serial_number": "SN-DEMO-1010",
+    "os": "Windows Server",
+    "support_group": "Windows Platform Team",
+    "owned_by": "Alex Rivera",
+    "last_discovered": "2026-11-29 10:15:00",
+    "install_status": "1",
+    "sys_id": "00000000000000000000000000000013"
+  },
+  {
+    "name": "lnx-app-011",
+    "sys_class_name": "cmdb_ci_linux_server",
+    "serial_number": "SN-DEMO-1011",
+    "os": "Linux",
+    "support_group": "Linux Platform Team",
+    "owned_by": "Alex Rivera",
+    "last_discovered": "2026-11-27 10:15:00",
+    "install_status": "1",
+    "sys_id": "00000000000000000000000000000014"
+  },
+  {
+    "name": "lnx-app-012",
+    "sys_class_name": "cmdb_ci_linux_server",
+    "serial_number": "SN-DEMO-1012",
+    "os": "Linux",
+    "support_group": "Linux Platform Team",
+    "owned_by": "Jordan Lee",
+    "last_discovered": "2026-11-24 10:15:00",
+    "install_status": "1",
+    "sys_id": "00000000000000000000000000000015"
+  },
+  {
+    "name": "win-app-013",
+    "sys_class_name": "cmdb_ci_win_server",
+    "serial_number": "SN-DEMO-1013",
+    "os": "Windows Server",
+    "support_group": "Windows Platform Team",
+    "owned_by": "Sam Patel",
+    "last_discovered": "2026-09-29 10:15:00",
+    "install_status": "1",
+    "sys_id": "00000000000000000000000000000016"
+  },
+  {
+    "name": "db-inst-00",
+    "sys_class_name": "cmdb_ci_db_instance",
+    "support_group": "Database Operations",
+    "owned_by": "Alex Rivera",
+    "last_discovered": "2026-11-28 02:00:00",
+    "install_status": "1",
+    "sys_id": "00000000000000000000000000000017"
+  },
+  {
+    "name": "db-inst-01",
+    "sys_class_name": "cmdb_ci_db_instance",
+    "support_group": "Database Operations",
+    "owned_by": "Jordan Lee",
+    "last_discovered": "2026-11-28 02:00:00",
+    "install_status": "1",
+    "sys_id": "00000000000000000000000000000018"
+  },
+  {
+    "name": "db-inst-02",
+    "sys_class_name": "cmdb_ci_db_instance",
+    "support_group": "Database Operations",
+    "owned_by": "Sam Patel",
+    "last_discovered": "2026-11-28 02:00:00",
+    "install_status": "1",
+    "sys_id": "00000000000000000000000000000019"
+  },
+  {
+    "name": "db-inst-03",
+    "sys_class_name": "cmdb_ci_db_instance",
+    "support_group": "Database Operations",
+    "owned_by": "Taylor Kim",
+    "last_discovered": "2026-11-28 02:00:00",
+    "install_status": "1",
+    "sys_id": "0000000000000000000000000000001a"
+  },
+  {
+    "name": "lnx-app-dup",
+    "sys_class_name": "cmdb_ci_linux_server",
+    "serial_number": "SN-DEMO-1002",
+    "os": "Linux",
+    "support_group": "Linux Platform Team",
+    "owned_by": "Sam Patel",
+    "last_discovered": "2026-11-27 10:00:00",
+    "install_status": "1",
+    "sys_id": "0000000000000000000000000000001b"
+  },
+  {
+    "name": "win-legacy-099",
+    "sys_class_name": "cmdb_ci_win_server",
+    "serial_number": "SN-DEMO-9099",
+    "os": "Windows Server",
+    "support_group": "Windows Platform Team",
+    "owned_by": "Jordan Lee",
+    "last_discovered": "",
+    "install_status": "1",
+    "sys_id": "0000000000000000000000000000001c"
+  },
+  {
+    "name": "lnx-retired-001",
+    "sys_class_name": "cmdb_ci_linux_server",
+    "serial_number": "SN-DEMO-1002",
+    "os": "Linux",
+    "install_status": "7",
+    "support_group": "Linux Platform Team",
+    "owned_by": "Sam Patel",
+    "last_discovered": "2025-01-01 00:00:00",
+    "sys_id": "0000000000000000000000000000001d"
+  },
+  {
+    "name": "Legacy Reporting",
+    "sys_class_name": "cmdb_ci_business_app",
+    "owned_by": "Taylor Kim",
+    "it_application_owner": "",
+    "install_status": "1",
+    "sys_id": "0000000000000000000000000000001e"
+  }
+]
