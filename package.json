@@ -1,0 +1,14 @@
+{
+  "name": "servicenow-cmdb-health-toolkit",
+  "version": "1.0.0",
+  "description": "CMDB and CSDM data-quality checks (completeness, duplicates, orphans, staleness, CSDM) with a ServiceNow Script Include adapter.",
+  "main": "src/healthChecker.js",
+  "scripts": {
+    "test": "node --test",
+    "report": "node src/cli.js --cis data/sample_cis.json --rels data/sample_relationships.json --out docs/sample-report.md"
+  },
+  "engines": { "node": ">=20" },
+  "keywords": ["servicenow", "cmdb", "csdm", "itom", "discovery", "data-quality"],
+  "author": "Gowthami Petakamsetti",
+  "license": "MIT"
+}
